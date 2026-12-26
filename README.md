@@ -12,6 +12,11 @@ Independent PS4 homebrew compatibility research and documentation.
 |---|---|---|---|
 | 9.00–14.05 | Not verified | Not verified | Not verified |
 
+## Project documentation
+
+- [Testing protocol and report template](docs/TESTING.md)
+- [Project website source](index.html)
+
 ## Project goals
 
 - Track firmware and console-model compatibility separately.
@@ -19,9 +24,15 @@ Independent PS4 homebrew compatibility research and documentation.
 - Publish safe homebrew-development documentation.
 - Avoid distributing exploit payloads or instructions that bypass platform security or DRM.
 
-## Test report template
+## Enable the project website
 
-For each report, include the exact firmware version, console model family, test date, high-level procedure, result, and any error message. Do not publish account credentials, serial numbers, or other private identifiers.
+The website source is in `index.html`. To publish it with GitHub Pages:
+
+1. Open the repository **Settings**.
+2. Select **Pages** in the sidebar.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select branch **main** and folder **/(root)**, then press **Save**.
+5. Wait for GitHub Pages to finish publishing. The Pages section will show the exact website URL.
 
 ## Disclaimer
 
